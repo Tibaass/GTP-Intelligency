@@ -101,4 +101,5 @@ body{
 
 .button-login button:hover {
     background-color: #8d0721;
+    font-weight: bold;
 }
